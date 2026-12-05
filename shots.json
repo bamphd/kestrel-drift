@@ -1,6 +1,1 @@
-[
-  { "name": "1-voyage.jpg", "query": "?shot=play&seed=7" },
-  { "name": "2-chart.jpg", "query": "?shot=chart&seed=7" },
-  { "name": "3-gate.jpg", "query": "?shot=end&seed=7" },
-  { "name": "4-title.jpg", "query": "?shot=start&seed=7" }
-]
+[{"name":"1-voyage.jpg","query":"?shot=play&seed=19"},{"name":"2-chart.jpg","query":"?shot=chart&seed=11"},{"name":"3-gate.jpg","query":"?shot=end&seed=7"},{"name":"4-scan.jpg","query":"?shot=chart&seed=5"}]
